@@ -1,0 +1,20 @@
+{
+  "name": "agentic_contract",
+  "package": "agentic-contract",
+  "version": "1.0.0",
+  "title": "مكتبة agentic_contract للغة APL",
+  "description": "مكتبة agentic_contract للغة APL. كلمات عربية للغة APL تلف حزمة agentic_contract.",
+  "entry": "agentic_contract_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "agentic-contract"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "agentic_contract"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-agentic_contract"
+}
